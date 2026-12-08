@@ -1,4 +1,37 @@
+<p><sub>PRODIGY PROJECT STUDIOS &nbsp; / &nbsp; FRONTEND ENGINEERING &nbsp; / &nbsp; 01</sub></p>
+
 # Wattlebridge Technical Recruitment
+
+### A recruitment experience built around people, place and considered interaction.
+
+A responsive React and TypeScript assessment for an IT and technical recruitment business in Perth. The experience combines locally served imagery, an accessible navigation dialog and a custom motion system with a clearly labelled, browser-only enquiry demonstration.
+
+[Explore the live experience](https://wattlebridge.digitalprodigy.dev) · [Motion engine](src/motion.ts) · [Application](src/App.tsx) · [Enquiry form](src/EnquiryForm.tsx) · [Build brief](docs/WATTLEBRIDGE_CODEX_BUILD_BRIEF.md)
+
+---
+
+| Experience | Engineering detail |
+| :--- | :--- |
+| **Editorial composition** | Arched imagery, a Perth riverfront transition and responsive typography frame the recruitment story. |
+| **Motion with safeguards** | Native scrolling, interruptible anchor navigation, reduced-motion support and a reveal failsafe keep content accessible. |
+| **Purposeful interaction** | A modal navigation dialog manages focus; employer and candidate journeys preselect the relevant enquiry context. |
+| **Honest demo boundary** | Validated enquiries are saved locally in the browser; this assessment does not send email or make a submission to a backend. |
+
+### Implementation at a glance
+
+```mermaid
+flowchart LR
+  A["React interface"] --> B["Audience selection"]
+  B --> C["Validated enquiry"]
+  C --> D["Browser local storage"]
+  A --> E["Motion and navigation"]
+```
+
+The sections below retain the original development handoff, implementation detail, validation notes and attribution.
+
+---
+
+## Original project overview
 
 A React and TypeScript homepage built with Vite for the Wattlebridge assessment. It uses the supplied Wattlebridge SVG artwork and locally served WebP versions of the approved photographs.
 
